@@ -7,7 +7,7 @@ Chào mừng các bạn bắt đầu với EasyWeb
 
 ### Tiêu chí đánh giá 
 
-1. Hiểu, áp dụng như thói quen các nguyên tắc chung của EasyWeb, xem tại [day](https://github.com/easywebhub/tasks)
+1. Hiểu, áp dụng như thói quen các nguyên tắc chung của EasyWeb, xem tại [đây](https://github.com/easywebhub/tasks)
 
 3. Tinh thần cầu tiến, ham học hỏi và làm việc theo team-work
 
