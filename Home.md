@@ -3,7 +3,7 @@ Chào mừng các bạn bắt đầu với EasyWeb
 ### Nhân Sự Mới
 - Là các bạn sinh viên, mới ra trường 
 - Là các bạn muốn chuyển sang ngành công nghệ thông tin
-- Là các bạn nhiều kinh nghiệm, kĩ năng về CNTT
+- Là các bạn nhiều kinh nghiệm, kĩ năng về CNTT trong các môi trường khác
 
 ### Tiêu chí đánh giá 
 
