@@ -11,8 +11,7 @@ Chào mừng các bạn bắt đầu với EasyWeb
 
 3. Tinh thần cầu tiến, ham học hỏi và làm việc theo team-work
 
-2. Mức độ tiến bộ, cải thiện của nhân sự không quan trọng kinh nghiệm, kĩ năng, kiến thức ban đầu
- - được đo lường bằng giá trị công việc được tăng lên theo thời gian
+2. Mức độ tiến bộ, cải thiện của nhân sự không quan trọng kinh nghiệm, kĩ năng, kiến thức ban đầu. Và được đo lường bằng giá trị công việc được tăng lên theo thời gian
 
 ### Giá trị EasyWeb mang lại
 
