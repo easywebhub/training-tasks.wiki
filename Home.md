@@ -1,6 +1,11 @@
 Chào mừng các bạn bắt đầu với EasyWeb
 
-### Tiêu chí đánh giá Nhân Sự Mới
+### Nhân Sự Mới
+- Là các bạn sinh viên, mới ra trường 
+- Là các bạn muốn chuyển sang ngành công nghệ thông tin
+- Là các bạn nhiều kinh nghiệm, kĩ năng về CNTT
+
+### Tiêu chí đánh giá 
 
 1. Hiểu, áp dụng như thói quen các nguyên tắc chung của EasyWeb, xem tại [day](https://github.com/easywebhub/tasks)
 
@@ -8,7 +13,7 @@ Chào mừng các bạn bắt đầu với EasyWeb
 
 2. Mức độ tiến bộ, cải thiện của nhân sự không quan trọng kinh nghiệm, kĩ năng, kiến thức ban đầu
 
-### Giá trị mang lại
+### Giá trị EasyWeb mang lại
 
 #### Giá trị hữu hình
 - Chính sách đãi ngộ (lương, thưởng, vật dụng,...) tương xứng với giá trị tạo ra bằng kết quả công việc
