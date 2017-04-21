@@ -11,7 +11,7 @@ Chào mừng các bạn bắt đầu với EasyWeb
 
 3. Tinh thần cầu tiến, ham học hỏi và làm việc theo team-work
 
-2. Dựa vào mức độ tiến bộ, cải thiện của nhân sự, và không quan trọng kinh nghiệm, kĩ năng, kiến thức ban đầu. 
+2. Dựa vào mức độ tiến bộ, cải thiện của mỗi cá nhân, và không quan trọng kinh nghiệm, kĩ năng, kiến thức ban đầu. 
   - được đo lường bằng giá trị công việc được tăng lên theo thời gian
   - bao gồm giá trị từ kết quả bạn đạt được + giá trị của đồng đội xung quanh được cải thiện dưới sự tác động của bạn
 
